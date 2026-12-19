@@ -3,94 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANDIJAN NEXUS — Global Industrial Ecosystem</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>ANDIJAN NEXUS v3 — Sanoat, Trading, V-Code & Cashflow</title>
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="glow-bg"></div>
-  <header class="navbar">
-    <div class="brand">
-      <span class="dot"></span>
-      <span>ANDIJAN NEXUS</span>
-    </div>
-    <nav>
-      <a href="#map">3D Xarita</a>
-      <a href="#ai">AI Kooperatsiya</a>
-      <a href="#calculator">ROI Kalkulyator</a>
+  <div class="glow"></div>
+  <header class="topbar">
+    <div class="logo"><span class="dot"></span> ANDIJAN NEXUS v3</div>
+    <nav class="nav">
+      <a href="#trading">1. Trading (100)</a>
+      <a href="#vcode">2. V-Code (100)</a>
+      <a href="#cashflow">3. Pul Oqimi</a>
+      <a href="#academy">Sanoat (100)</a>
+      <a href="#business">Biznes</a>
     </nav>
-    <button class="btn-primary" id="openDemoBtn">Investor Kirishi</button>
+    <div class="actions">
+      <button id="fcBtn" class="btn-outline">FC ID Kirish</button>
+      <button id="adminBtn" class="btn-primary">Admin (PIN)</button>
+    </div>
   </header>
 
-  <main>
+  <main class="container">
     <section class="hero">
-      <div class="badge">O‘ZBEKISTON SANOAT EKOTIZIMI • ANDIJON 2026</div>
-      <h1>Andijonni Jahon Sanoat Markaziga Aylantiring</h1>
-      <p>
-        Virtual sanoat xaritasi (Digital Twin), sun’iy intellekt asosidagi B2B kooperatsiya
-        va bo‘sh ishlab chiqarish quvvatlari birjasi — barchasi bitta platformada.
-      </p>
-      <div class="search-glass">
-        <input type="text" id="searchInput" placeholder="Nima ishlab chiqarmoqchisiz? (masalan: EV qismlar, tekstil, PCB)" />
-        <button class="btn-primary" id="searchBtn">AI Qidiruv</button>
-      </div>
-      <div class="stats-grid">
-        <div class="glass-card">
-          <div class="stat-num" id="exportStat">$4.8B+</div>
-          <div class="stat-label">Eksport Salohiyati</div>
-        </div>
-        <div class="glass-card">
-          <div class="stat-num">142</div>
-          <div class="stat-label">Faol Sanoat Maydoni</div>
-        </div>
-        <div class="glass-card">
-          <div class="stat-num">0.8s</div>
-          <div class="stat-label">AI Matchmaking Tezligi</div>
-        </div>
-        <div class="glass-card">
-          <div class="stat-num">38%</div>
-          <div class="stat-label">Bo‘sh Quvvat Zaxirasi</div>
-        </div>
-      </div>
+      <span class="badge">ANDIJON GLOBAL INDUSTRIAL HUB • v3</span>
+      <h1>Sanoat, Trading, V-Code va Pul Oqimi Akademiyasi</h1>
+      <div id="userStatus" class="status-bar">FC ID holati: Kirilmagan (tasdiqlangach faqat sizga ko'rinadi).</div>
     </section>
 
-    <section id="map" class="section">
-      <h2>3D Sanoat Klasterlari</h2>
-      <div class="cards-3">
-        <div class="glass-card">
-          <h3>Asaka Avto &amp; EV Klasteri</h3>
-          <p>Kommunikatsiya: 110 kV elektr, sanoat gaz, temir yo‘l terminali yaqin.</p>
-          <span class="tag">Tayyor Sexlar</span>
-        </div>
-        <div class="glass-card">
-          <h3>Andijon Texno-Parki</h3>
-          <p>Elektrotexnika, yarimo‘tkazgich yig‘ish va aqlli logistika markazi.</p>
-          <span class="tag">Soliq Imtiyozi</span>
-        </div>
-        <div class="glass-card">
-          <h3>Shahrixon &amp; Xonobod</h3>
-          <p>Yengil sanoat, eksportbop tekstil va yashil energiya (Solar) zonalari.</p>
-          <span class="tag">Green Energy</span>
-        </div>
-      </div>
+    <section id="trading" class="section">
+      <h2>1-bo'lim: Trading (100 Video Dars — 10 Bepul, Har 10 Talik 70,000 so'm)</h2>
+      <div id="tradingPacks" class="grid-2"></div>
+      <div id="tradingList" class="courses-grid"></div>
     </section>
 
-    <section id="calculator" class="section">
-      <h2>Investor ROI Kalkulyatori</h2>
-      <div class="glass-card calc-box">
-        <label>Investitsiya hajmi (USD): <strong id="invVal">$500,000</strong></label>
-        <input type="range" id="invRange" min="100000" max="5000000" step="50000" value="500000" />
-        <div class="roi-result">
-          <span>Taxminiy yillik daromad (24%): <strong id="annualReturn">$120,000</strong></span>
-          <span>Qaytish muddati: <strong id="payback">~4.1 yil</strong></span>
-        </div>
-      </div>
+    <section id="vcode" class="section">
+      <h2>2-bo'lim: V-Code (100 Video Dars — 10 Bepul, Har 10 Talik 70,000 so'm)</h2>
+      <div id="vcodePacks" class="grid-2"></div>
+      <div id="vcodeList" class="courses-grid"></div>
+    </section>
+
+    <section id="cashflow" class="section">
+      <h2>3-bo'lim: Pul Oqimi & Sarflash (5 Pullik Dars, Qolgani Bepul)</h2>
+      <div id="cashflowList" class="courses-grid"></div>
+    </section>
+
+    <section id="academy" class="section">
+      <h2>Sanoat Akademiyasi (100 Video Dars — 10 Bepul, Har 10 Talik 70,000 so'm)</h2>
+      <div id="academyPacks" class="grid-2"></div>
+      <div id="academyList" class="courses-grid"></div>
+    </section>
+
+    <section id="business" class="section">
+      <h2>Biznes Maslahatlar & Tenderlar</h2>
+      <div id="adviceList" class="grid-3"></div>
+      <div id="tendersList" class="grid-2" style="margin-top:14px"></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>ANDIJAN NEXUS — Digital Twin &amp; AI Industrial Hub Prototype</p>
-  </footer>
+  <div id="fcModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>FC ID Verifikatsiya</h3>
+      <input id="fcInput" placeholder="FC ID (masalan: FC-AND-9001)" />
+      <input id="fcName" placeholder="Ism familiya" />
+      <input id="fcCompany" placeholder="Kompaniya" />
+      <input id="fcPhone" placeholder="Telefon" />
+      <div class="modal-actions">
+        <button id="fcSubmit" class="btn-primary">Saqlash & Kirish</button>
+        <button id="fcClose" class="btn-outline">Yopish</button>
+      </div>
+    </div>
+  </div>
 
-  <script src="app.js"></script>
+  <div id="adminModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Admin Panel (PIN)</h3>
+      <input id="adminPinInput" type="password" placeholder="PIN kod" />
+      <div class="modal-actions">
+        <button id="adminSubmit" class="btn-primary">Kirish</button>
+        <button id="adminClose" class="btn-outline">Yopish</button>
+      </div>
+      <div id="adminPanel" class="admin-box hidden"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
 </body>
 </html>

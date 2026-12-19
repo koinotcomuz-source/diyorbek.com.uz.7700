@@ -1,0 +1,13 @@
+{
+  "name": "andijan-nexus-v3",
+  "version": "3.0.0",
+  "description": "ANDIJAN NEXUS v3 - Render Server, FC ID Auth, Admin 2233, Trading 100, V-Code 100, Cashflow 5-Paid/Free",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
